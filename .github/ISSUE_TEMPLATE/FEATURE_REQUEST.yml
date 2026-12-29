@@ -7,6 +7,19 @@ body:
       value: |
         Thanks for taking the time to report this! I appreciate your help! 🙇
 
+  - type: checkboxes
+    id: pre-check
+    attributes:
+      label: Pre-check
+      description: Please submit only requests that you’ve personally thought through. Requests that contain LLM-generated content without meaningful human review may be closed.
+      options:
+        - label: This request is based on an actual need and is not just something an LLM suggested.
+          required: true
+        - label: I have verified myself that the feature doesn’t exist yet.
+          required: true
+        - label: I have reviewed the full request and can explain and answer questions about it.
+          required: true
+
   - type: textarea
     id: problem
     attributes:
@@ -64,3 +77,24 @@ body:
       value: |
         ## H5P-specific details
         Complete the relevant details and checks below.
+
+  - type: textarea
+    id: h5p-details
+    attributes:
+      label: H5P details
+      description: Include the content type and version, and the H5P integration/platform and version.
+      value: |
+        H5P content type and version:
+        H5P integration/platform and version:
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: h5p-checks
+    attributes:
+      label: H5P checks
+      options:
+        - label: I’ve considered how this might affect existing content.
+        - label: I’ve considered editor and learner experiences, where relevant.
+        - label: I’ve considered scoring, feedback, or xAPI behavior, where relevant.
+        - label: I’ve considered localization, where relevant.

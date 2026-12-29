@@ -7,6 +7,19 @@ body:
       value: |
         Thanks for taking the time to report this! I appreciate your help! 🙇
 
+  - type: checkboxes
+    id: pre-check
+    attributes:
+      label: Pre-check
+      description: Please submit only bugs that you’ve personally verified. Reports that contain LLM-generated content without meaningful human verification may be closed.
+      options:
+        - label: I have observed this bug myself and am not just passing on what an LLM told me.
+          required: true
+        - label: I have followed the steps I describe below myself, and the actual behavior is what I saw.
+          required: true
+        - label: I have reviewed the full report and can explain and answer questions about it.
+          required: true
+
   - type: textarea
     id: summary
     attributes:
@@ -51,7 +64,6 @@ body:
       description: Share relevant details and check any items that apply.
       value: |
         - [ ] I checked for an existing report about this bug.
-        - [ ] I can reproduce the bug using the steps above.
         - [ ] I considered whether it occurs at different screen sizes or on other supported browsers/platforms.
         - [ ] I considered accessibility or keyboard-use effects, where relevant.
 
@@ -77,4 +89,4 @@ body:
         H5P integration/platform and version:
         Link to affected content (if publicly accessible):
     validations:
-      required: true
+      required: false
