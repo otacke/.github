@@ -1,0 +1,66 @@
+name: Feature request
+description: Suggest an improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! I appreciate your help! 🙇
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this feature solve?
+      description: Describe the need or difficulty behind your suggestion.
+      placeholder: I'm trying to... but...
+    validations:
+      required: true
+  
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like to happen?
+      description: Describe the feature or behavior you’d like.
+    validations:
+      required: true
+
+  - type: textarea
+    id: broader-use
+    attributes:
+      label: Who else might benefit from this feature?
+      description: Explain who else could find this useful and why. Examples or evidence of broader demand are helpful, but not required.
+      placeholder: This could also help...
+    validations:
+      required: false
+  
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: Have you considered other approaches, or found a workaround?
+    validations:
+      required: false
+
+  - type: textarea
+    id: general-context
+    attributes:
+      label: General context
+      description: Add examples, screenshots, or other details that help explain the request.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: general-checks
+    attributes:
+      label: General checks
+      options:
+        - label: I checked for an existing request about the same feature.
+        - label: This request describes a problem or use case, not only a preferred implementation.
+        - label: I’ve considered accessibility and keyboard use, where relevant.
+        - label: I’ve considered different screen sizes or devices, where relevant.
+
+  - type: markdown
+    attributes:
+      value: |
+        ## H5P-specific details
+        Complete the relevant details and checks below.
